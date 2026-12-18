@@ -1,0 +1,20 @@
+
+# Dependencies
+**/node_modules/
+
+# Environment variables
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+
+# Cache
+**/.cache/
+
+# Build files
+**/dist/
+**/build/
+
+# Logs
+*.log
