@@ -1,0 +1,5 @@
+{"name":"tms","private":true,"scripts":{
+"setup":"npm install && npm install --prefix server && npm install --prefix client",
+"dev":"concurrently -n api,web -c green,cyan \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+"seed":"npm run seed --prefix server"},
+"devDependencies":{"concurrently":"^8.2.2"}}
